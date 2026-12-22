@@ -1,5 +1,7 @@
 # Accessibility testing with axe-core
 
+![axe-core](https://img.shields.io/badge/axe--core-0D1117?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=00E5FF) ![WCAG](https://img.shields.io/badge/WCAG-0D1117?style=flat-square) ![pages](https://img.shields.io/badge/pages-3-0D1117?style=flat-square) ![serious](https://img.shields.io/badge/serious_violations-0-0D1117?style=flat-square)
+
 An axe-core audit of the public demo shop, run headlessly in CI. It fails the build on any serious or critical violation and reports everything else.
 
 ## What it runs

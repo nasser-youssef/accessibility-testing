@@ -1,0 +1,13 @@
+{
+  "name": "accessibility-testing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "axe-core accessibility audit of the demo shop, run in CI",
+  "scripts": {
+    "audit": "node audit.js"
+  },
+  "dependencies": {
+    "axe-core": "^4.14.1",
+    "puppeteer-core": "^26.3.0"
+  }
+}
